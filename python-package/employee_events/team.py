@@ -1,12 +1,12 @@
 # Import the QueryBase class
-import .query_base from QueryBase
+from .query_base import QueryBase
 
 # Import dependencies for sql execution
-from .sql_execution import query
+from .sql_execution import *
 
 # Create a subclass of QueryBase
 # called  `Team`
-class Team(QueryBase)
+class Team(QueryBase):
 
     # Set the class attribute `name`
     # to the string "team"
@@ -25,12 +25,11 @@ class Team(QueryBase)
         # the team_name and team_id columns
         # from the team table for all teams
         # in the database
-        return 
-            """
+        return f"""
             SELECT team_name, team_id
             FROM team
-            """
-    
+        """
+
 
     # Define a `username` method
     # that receives an ID argument
@@ -45,12 +44,11 @@ class Team(QueryBase)
         # Use f-string formatting and a WHERE filter
         # to only return the team name related to
         # the ID argument
-        return 
-            f"""
+        return f"""
             SELECT team_name
             FROM team
             WHERE team_id = {id}
-            """
+        """
 
 
     # Below is method with an SQL query

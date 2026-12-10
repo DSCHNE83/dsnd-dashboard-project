@@ -24,7 +24,7 @@ from combined_components import FormGroup, CombinedComponent
 
 # Create a subclass of base_components/dropdown
 # called `ReportDropdown`
-class ReportDropdown(self, dropdown):
+class ReportDropdown(Dropdown):
     
     # Overwrite the build_component method
     # ensuring it has the same parameters
@@ -222,7 +222,7 @@ class DashboardFilters(FormGroup):
     
 # Create a subclass of CombinedComponents
 # called `Report`
-class Report(CombinedComponents):
+class Report(CombinedComponent):
 
     # Set the `children`
     # class attribute to a list
