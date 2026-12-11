@@ -261,7 +261,7 @@ def root():
 # parameterize the employee ID 
 # to a string datatype
 @app.get("/employee/{employee_id:str}")
-def employee(employee_id):
+def employee(employee_id:str):
 
     # Call the initialized report
     # pass the ID and an instance
@@ -277,7 +277,7 @@ def employee(employee_id):
 # parameterize the team ID 
 # to a string datatype
 @app.get("/team/{team_id:str}")
-def employee(team_id):
+def employee(team_id:str):
 
     # Call the initialized report
     # pass the id and an instance
